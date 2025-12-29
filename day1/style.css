@@ -1,0 +1,22 @@
+#box{
+    color: blueviolet;
+    background-color: wheat;
+    text-decoration: underline;
+    text-decoration: overline;
+    text-decoration: wavy;
+}
+.heading{
+    color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    background-color: purple;
+    text-align: right;
+}
+button{
+    background: green;
+    color: antiquewhite;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
